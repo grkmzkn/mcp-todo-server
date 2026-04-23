@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "todo-manager": {
+      "command": "C:\\Users\\gorkemozkan\\Desktop\\gorkDrive\\mcp-todo-server\\env\\Scripts\\python.exe",
+      "args": ["C:\\Users\\gorkemozkan\\Desktop\\gorkDrive\\mcp-todo-server\\server.py"],
+      "env": {}
+    }
+  }
+}
